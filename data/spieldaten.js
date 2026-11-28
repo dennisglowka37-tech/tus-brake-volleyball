@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-11-28T17:49",
+ "stand": "2026-11-29T00:20",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -40,6 +40,16 @@ window.SPIELDATEN = {
     },
     {
      "platz": 4,
+     "team": "Spvg. Steinhagen",
+     "kurz": "Spvg. Steinhagen",
+     "status": "",
+     "spiele": 7,
+     "siege": 5,
+     "saetze": "16:11",
+     "punkte": 13
+    },
+    {
+     "platz": 5,
      "team": "Telekom Post SV Bielefeld III",
      "kurz": "Telekom Post SV Bielefeld III",
      "status": "",
@@ -49,7 +59,7 @@ window.SPIELDATEN = {
      "punkte": 13
     },
     {
-     "platz": 5,
+     "platz": 6,
      "team": "TV Pivitsheide",
      "kurz": "Pivitsheide",
      "status": "",
@@ -57,16 +67,6 @@ window.SPIELDATEN = {
      "siege": 4,
      "saetze": "17:17",
      "punkte": 12
-    },
-    {
-     "platz": 6,
-     "team": "Spvg. Steinhagen",
-     "kurz": "Spvg. Steinhagen",
-     "status": "",
-     "spiele": 6,
-     "siege": 4,
-     "saetze": "13:11",
-     "punkte": 10
     },
     {
      "platz": 7,
@@ -103,9 +103,9 @@ window.SPIELDATEN = {
      "team": "SG Levern-Rahden",
      "kurz": "SG Levern-Rahden",
      "status": "ab",
-     "spiele": 6,
+     "spiele": 7,
      "siege": 0,
-     "saetze": "2:18",
+     "saetze": "2:21",
      "punkte": 1
     }
    ],
@@ -1391,15 +1391,31 @@ window.SPIELDATEN = {
      "nr": "40",
      "heim": "SG Levern-Rahden",
      "gast": "Spvg. Steinhagen",
-     "ergebnis": null,
-     "halle": {
-      "name": "2-fach Sporthalle Wehdem",
-      "strasse": "Mesenkämper Straße 11",
-      "plz": "32351",
-      "ort": "Stemwede",
-      "lat": 52.4335749,
-      "lng": 8.4586183
+     "ergebnis": {
+      "saetze": [
+       0,
+       3
+      ],
+      "baelle": [
+       59,
+       75
+      ],
+      "details": [
+       [
+        17,
+        25
+       ],
+       [
+        23,
+        25
+       ],
+       [
+        19,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
@@ -4875,13 +4891,23 @@ window.SPIELDATEN = {
      "team": "TuS Asemissen II",
      "kurz": "TuS Asemissen II",
      "status": "",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 3,
-     "saetze": "12:8",
+     "saetze": "12:11",
      "punkte": 10
     },
     {
      "platz": 6,
+     "team": "ATSV Espelkamp II",
+     "kurz": "ATSV Espelkamp II",
+     "status": "",
+     "spiele": 6,
+     "siege": 2,
+     "saetze": "7:14",
+     "punkte": 5
+    },
+    {
+     "platz": 7,
      "team": "Tus Brake IV",
      "kurz": "Tus Brake IV",
      "status": "",
@@ -4889,16 +4915,6 @@ window.SPIELDATEN = {
      "siege": 1,
      "saetze": "9:15",
      "punkte": 5
-    },
-    {
-     "platz": 7,
-     "team": "ATSV Espelkamp II",
-     "kurz": "ATSV Espelkamp II",
-     "status": "",
-     "spiele": 5,
-     "siege": 1,
-     "saetze": "4:14",
-     "punkte": 2
     },
     {
      "platz": 8,
@@ -5675,19 +5691,35 @@ window.SPIELDATEN = {
     },
     {
      "datum": "2026-11-28T16:30",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "24",
      "heim": "ATSV Espelkamp II",
      "gast": "TuS Asemissen II",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Mindener Straße",
-      "strasse": "Mindener Str. 98",
-      "plz": "32049",
-      "ort": "Herford",
-      "lat": 52.12595,
-      "lng": 8.68552
+     "ergebnis": {
+      "saetze": [
+       3,
+       0
+      ],
+      "baelle": [
+       75,
+       55
+      ],
+      "details": [
+       [
+        25,
+        19
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        25,
+        19
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TG Herford II"
     },
     {
@@ -8157,10 +8189,10 @@ window.SPIELDATEN = {
      "team": "Bielefelder TG",
      "kurz": "Bielefelder TG",
      "status": "auf",
-     "spiele": 6,
+     "spiele": 7,
      "siege": 6,
-     "saetze": "18:3",
-     "punkte": 17
+     "saetze": "20:6",
+     "punkte": 18
     },
     {
      "platz": 2,
@@ -8204,23 +8236,23 @@ window.SPIELDATEN = {
     },
     {
      "platz": 6,
+     "team": "TuS Brake II",
+     "kurz": "TuS Brake II",
+     "status": "",
+     "spiele": 7,
+     "siege": 3,
+     "saetze": "13:16",
+     "punkte": 8
+    },
+    {
+     "platz": 7,
      "team": "SV Höxter",
      "kurz": "SV Höxter",
-     "status": "",
+     "status": "rel-ab",
      "spiele": 7,
      "siege": 2,
      "saetze": "8:15",
      "punkte": 7
-    },
-    {
-     "platz": 7,
-     "team": "TuS Brake II",
-     "kurz": "TuS Brake II",
-     "status": "rel-ab",
-     "spiele": 6,
-     "siege": 2,
-     "saetze": "10:14",
-     "punkte": 6
     },
     {
      "platz": 8,
@@ -9242,15 +9274,39 @@ window.SPIELDATEN = {
      "nr": "29",
      "heim": "Bielefelder TG",
      "gast": "TuS Brake II",
-     "ergebnis": null,
-     "halle": {
-      "name": "Sporthalle Königsbrügge",
-      "strasse": "Fritz-Reuter-Str. 30",
-      "plz": "33604",
-      "ort": "Bielefeld",
-      "lat": 52.01211,
-      "lng": 8.55439
+     "ergebnis": {
+      "saetze": [
+       2,
+       3
+      ],
+      "baelle": [
+       96,
+       95
+      ],
+      "details": [
+       [
+        25,
+        15
+       ],
+       [
+        25,
+        14
+       ],
+       [
+        13,
+        25
+       ],
+       [
+        19,
+        25
+       ],
+       [
+        14,
+        16
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "SV Höxter"
     },
     {
@@ -10016,6 +10072,16 @@ window.SPIELDATEN = {
    "tabelle": [
     {
      "platz": 1,
+     "team": "TuS Brake IV",
+     "kurz": "TuS Brake IV",
+     "status": "auf",
+     "spiele": 6,
+     "siege": 5,
+     "saetze": "17:5",
+     "punkte": 15
+    },
+    {
+     "platz": 2,
      "team": "Gütersloher TV III",
      "kurz": "Gütersloher TV III",
      "status": "auf",
@@ -10025,19 +10091,9 @@ window.SPIELDATEN = {
      "punkte": 13
     },
     {
-     "platz": 2,
+     "platz": 3,
      "team": "VfB Schloß Holte IV",
      "kurz": "VfB Schloß Holte IV",
-     "status": "auf",
-     "spiele": 5,
-     "siege": 4,
-     "saetze": "14:3",
-     "punkte": 13
-    },
-    {
-     "platz": 3,
-     "team": "TuS Brake IV",
-     "kurz": "TuS Brake IV",
      "status": "rel-auf",
      "spiele": 5,
      "siege": 4,
@@ -10049,10 +10105,10 @@ window.SPIELDATEN = {
      "team": "SF Sennestadt II",
      "kurz": "SF Sennestadt II",
      "status": "",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 4,
-     "saetze": "12:4",
-     "punkte": 12
+     "saetze": "14:7",
+     "punkte": 13
     },
     {
      "platz": 5,
@@ -10069,29 +10125,29 @@ window.SPIELDATEN = {
      "team": "Telekom Post SV Bielefeld V",
      "kurz": "TPSV Bielefeld V",
      "status": "",
-     "spiele": 5,
-     "siege": 1,
-     "saetze": "3:12",
-     "punkte": 3
+     "spiele": 6,
+     "siege": 2,
+     "saetze": "6:13",
+     "punkte": 6
     },
     {
      "platz": 7,
+     "team": "Wiedenbrücker TV",
+     "kurz": "Wiedenbrücker TV",
+     "status": "",
+     "spiele": 5,
+     "siege": 0,
+     "saetze": "1:15",
+     "punkte": 0
+    },
+    {
+     "platz": 8,
      "team": "SC Halle III",
      "kurz": "SC Halle III",
      "status": "",
      "spiele": 6,
      "siege": 0,
      "saetze": "0:18",
-     "punkte": 0
-    },
-    {
-     "platz": 8,
-     "team": "Wiedenbrücker TV",
-     "kurz": "Wiedenbrücker TV",
-     "status": "",
-     "spiele": 4,
-     "siege": 0,
-     "saetze": "0:12",
      "punkte": 0
     }
    ],
@@ -10795,36 +10851,80 @@ window.SPIELDATEN = {
     },
     {
      "datum": "2026-11-28T15:15",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "22",
      "heim": "SF Sennestadt II",
      "gast": "TuS Brake IV",
-     "ergebnis": null,
-     "halle": {
-      "name": "Schulzentrum Ost",
-      "strasse": "Am Anger 54",
-      "plz": "33332",
-      "ort": "Gütersloh",
-      "lat": 51.900581,
-      "lng": 8.4086823
+     "ergebnis": {
+      "saetze": [
+       2,
+       3
+      ],
+      "baelle": [
+       95,
+       107
+      ],
+      "details": [
+       [
+        17,
+        25
+       ],
+       [
+        17,
+        25
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        11,
+        15
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "Gütersloher TV III"
     },
     {
      "datum": "2026-11-28T15:15",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "24",
      "heim": "TPSV Bielefeld V",
      "gast": "Wiedenbrücker TV",
-     "ergebnis": null,
-     "halle": {
-      "name": "Gymnasium Schloß Holte-Stukenbrock",
-      "strasse": "Holter Str. 155",
-      "plz": "33758",
-      "ort": "Schloß Holte-Stukenbrock",
-      "lat": 51.90124,
-      "lng": 8.63477
+     "ergebnis": {
+      "saetze": [
+       3,
+       1
+      ],
+      "baelle": [
+       95,
+       84
+      ],
+      "details": [
+       [
+        25,
+        19
+       ],
+       [
+        20,
+        25
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        25,
+        22
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "VfB Schloß Holte IV"
     },
     {
