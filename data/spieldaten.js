@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-11-29T00:20",
+ "stand": "2026-11-29T17:50",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -33,10 +33,10 @@ window.SPIELDATEN = {
      "team": "Soester TV",
      "kurz": "Soester TV",
      "status": "",
-     "spiele": 6,
-     "siege": 5,
-     "saetze": "15:7",
-     "punkte": 13
+     "spiele": 7,
+     "siege": 6,
+     "saetze": "18:8",
+     "punkte": 16
     },
     {
      "platz": 4,
@@ -73,19 +73,19 @@ window.SPIELDATEN = {
      "team": "TV Brilon",
      "kurz": "TV Brilon",
      "status": "",
-     "spiele": 6,
-     "siege": 2,
-     "saetze": "13:15",
-     "punkte": 8
+     "spiele": 7,
+     "siege": 3,
+     "saetze": "16:16",
+     "punkte": 11
     },
     {
      "platz": 8,
      "team": "TuS Brake",
      "kurz": "TuS Brake",
      "status": "rel-ab",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 1,
-     "saetze": "8:18",
+     "saetze": "9:21",
      "punkte": 5
     },
     {
@@ -93,9 +93,9 @@ window.SPIELDATEN = {
      "team": "TV Emsdetten",
      "kurz": "TV Emsdetten",
      "status": "ab",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 2,
-     "saetze": "9:19",
+     "saetze": "10:22",
      "punkte": 4
     },
     {
@@ -1424,15 +1424,35 @@ window.SPIELDATEN = {
      "nr": "38",
      "heim": "TuS Brake",
      "gast": "Soester TV",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       89,
+       92
+      ],
+      "details": [
+       [
+        25,
+        27
+       ],
+       [
+        17,
+        25
+       ],
+       [
+        25,
+        15
+       ],
+       [
+        22,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
@@ -1441,15 +1461,35 @@ window.SPIELDATEN = {
      "nr": "37",
      "heim": "TV Brilon",
      "gast": "TV Emsdetten",
-     "ergebnis": null,
-     "halle": {
-      "name": "Kreissporthalle Schulzentrum",
-      "strasse": "Zur Jakobuslinde 21",
-      "plz": "59929",
-      "ort": "Brilon",
-      "lat": 51.3927444,
-      "lng": 8.5509219
+     "ergebnis": {
+      "saetze": [
+       3,
+       1
+      ],
+      "baelle": [
+       103,
+       85
+      ],
+      "details": [
+       [
+        25,
+        22
+       ],
+       [
+        28,
+        30
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        25,
+        12
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
@@ -2344,32 +2384,32 @@ window.SPIELDATEN = {
    "tabelle": [
     {
      "platz": 1,
+     "team": "SG Levern-Rahden II",
+     "kurz": "SG Levern-Rahden II",
+     "status": "auf",
+     "spiele": 5,
+     "siege": 4,
+     "saetze": "14:8",
+     "punkte": 11
+    },
+    {
+     "platz": 2,
      "team": "TuRa Löhne",
      "kurz": "TuRa Löhne",
-     "status": "auf",
+     "status": "rel-auf",
      "spiele": 5,
      "siege": 3,
      "saetze": "11:10",
      "punkte": 9
     },
     {
-     "platz": 2,
+     "platz": 3,
      "team": "TuS Brake II",
      "kurz": "TuS Brake II",
-     "status": "rel-auf",
-     "spiele": 3,
-     "siege": 3,
-     "saetze": "9:4",
-     "punkte": 8
-    },
-    {
-     "platz": 3,
-     "team": "SG Levern-Rahden II",
-     "kurz": "SG Levern-Rahden II",
      "status": "",
      "spiele": 4,
      "siege": 3,
-     "saetze": "11:8",
+     "saetze": "9:7",
      "punkte": 8
     },
     {
@@ -2991,15 +3031,31 @@ window.SPIELDATEN = {
      "nr": "17",
      "heim": "TuS Brake II",
      "gast": "SG Levern-Rahden II",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       0,
+       3
+      ],
+      "baelle": [
+       69,
+       77
+      ],
+      "details": [
+       [
+        23,
+        25
+       ],
+       [
+        21,
+        25
+       ],
+       [
+        25,
+        27
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TuS Bonneberg II"
     },
     {
@@ -3455,79 +3511,79 @@ window.SPIELDATEN = {
      "team": "DJK Grün-Weiß Rheda",
      "kurz": "DJK Grün-Weiß Rheda",
      "status": "auf",
-     "spiele": 5,
-     "siege": 5,
-     "saetze": "15:0",
-     "punkte": 15
+     "spiele": 6,
+     "siege": 6,
+     "saetze": "18:0",
+     "punkte": 18
     },
     {
      "platz": 2,
      "team": "Spvg. Steinhagen II",
      "kurz": "Spvg. Steinhagen II",
      "status": "rel-auf",
-     "spiele": 5,
-     "siege": 4,
-     "saetze": "12:6",
-     "punkte": 11
+     "spiele": 6,
+     "siege": 5,
+     "saetze": "15:7",
+     "punkte": 14
     },
     {
      "platz": 3,
      "team": "TuS Viktoria Rietberg",
      "kurz": "TuS Viktoria Rietberg",
      "status": "",
-     "spiele": 5,
-     "siege": 3,
-     "saetze": "11:7",
-     "punkte": 10
+     "spiele": 6,
+     "siege": 4,
+     "saetze": "14:8",
+     "punkte": 13
     },
     {
      "platz": 4,
-     "team": "TuS Brake III",
-     "kurz": "TuS Brake III",
+     "team": "SV Ubbedissen",
+     "kurz": "SV Ubbedissen 09",
      "status": "",
-     "spiele": 4,
+     "spiele": 6,
      "siege": 2,
-     "saetze": "8:9",
-     "punkte": 5
+     "saetze": "8:13",
+     "punkte": 6
     },
     {
      "platz": 5,
-     "team": "SF Sennestadt",
-     "kurz": "SF Sennestadt",
+     "team": "TuS Brake III",
+     "kurz": "TuS Brake III",
      "status": "",
      "spiele": 5,
      "siege": 2,
-     "saetze": "7:12",
+     "saetze": "8:12",
      "punkte": 5
     },
     {
      "platz": 6,
-     "team": "TuS Quelle III",
-     "kurz": "TuS Quelle III",
+     "team": "SF Sennestadt",
+     "kurz": "SF Sennestadt",
      "status": "",
-     "spiele": 5,
-     "siege": 1,
-     "saetze": "7:13",
+     "spiele": 6,
+     "siege": 2,
+     "saetze": "8:15",
      "punkte": 5
     },
     {
      "platz": 7,
-     "team": "Telekom Post SV Bielefeld VI",
-     "kurz": "Telekom Post SV Bielefeld VI",
+     "team": "TuS Quelle III",
+     "kurz": "TuS Quelle III",
      "status": "",
-     "spiele": 4,
+     "spiele": 6,
      "siege": 1,
-     "saetze": "5:11",
-     "punkte": 3
+     "saetze": "8:16",
+     "punkte": 5
     },
     {
      "platz": 8,
-     "team": "SV Ubbedissen",
-     "kurz": "SV Ubbedissen 09",
+     "team": "Telekom Post SV Bielefeld VI",
+     "kurz": "Telekom Post SV Bielefeld VI",
      "status": "",
      "spiele": 5,
      "siege": 1,
-     "saetze": "5:12",
+     "saetze": "6:14",
      "punkte": 3
     }
    ],
@@ -4234,15 +4290,35 @@ window.SPIELDATEN = {
      "nr": "23",
      "heim": "SF Sennestadt",
      "gast": "SV Ubbedissen 09",
-     "ergebnis": null,
-     "halle": {
-      "name": "Hans-Ehrenberg-Schule",
-      "strasse": "Elbeallee 75",
-      "plz": "33689",
-      "ort": "Bielefeld",
-      "lat": 51.9476133,
-      "lng": 8.5867344
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       76,
+       93
+      ],
+      "details": [
+       [
+        25,
+        18
+       ],
+       [
+        14,
+        25
+       ],
+       [
+        21,
+        25
+       ],
+       [
+        16,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "DJK Grün-Weiß Rheda"
     },
     {
@@ -4251,49 +4327,105 @@ window.SPIELDATEN = {
      "nr": "21",
      "heim": "Telekom Post SV Bielefeld VI",
      "gast": "Spvg. Steinhagen II",
-     "ergebnis": null,
-     "halle": {
-      "name": "Almhalle 1",
-      "strasse": "Melanchthonstr. 31",
-      "plz": "33615",
-      "ort": "Bielefeld",
-      "lat": 52.0310201,
-      "lng": 8.5175053
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       68,
+       98
+      ],
+      "details": [
+       [
+        25,
+        23
+       ],
+       [
+        19,
+        25
+       ],
+       [
+        13,
+        25
+       ],
+       [
+        11,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TuS Viktoria Rietberg"
     },
     {
      "datum": "2026-11-29T13:15",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "24",
      "heim": "DJK Grün-Weiß Rheda",
      "gast": "TuS Brake III",
-     "ergebnis": null,
-     "halle": {
-      "name": "Hans-Ehrenberg-Schule",
-      "strasse": "Elbeallee 75",
-      "plz": "33689",
-      "ort": "Bielefeld",
-      "lat": 51.9476133,
-      "lng": 8.5867344
+     "ergebnis": {
+      "saetze": [
+       3,
+       0
+      ],
+      "baelle": [
+       75,
+       45
+      ],
+      "details": [
+       [
+        25,
+        7
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        25,
+        16
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "SF Sennestadt"
     },
     {
      "datum": "2026-11-29T13:15",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "22",
      "heim": "TuS Viktoria Rietberg",
      "gast": "TuS Quelle III",
-     "ergebnis": null,
-     "halle": {
-      "name": "Almhalle 1",
-      "strasse": "Melanchthonstr. 31",
-      "plz": "33615",
-      "ort": "Bielefeld",
-      "lat": 52.0310201,
-      "lng": 8.5175053
+     "ergebnis": {
+      "saetze": [
+       3,
+       1
+      ],
+      "baelle": [
+       94,
+       71
+      ],
+      "details": [
+       [
+        19,
+        25
+       ],
+       [
+        25,
+        13
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        25,
+        14
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "Telekom Post SV Bielefeld VI"
     },
     {
@@ -4851,29 +4983,29 @@ window.SPIELDATEN = {
      "team": "1. VC Minden III",
      "kurz": "1. VC Minden III",
      "status": "auf",
-     "spiele": 5,
-     "siege": 5,
-     "saetze": "15:3",
-     "punkte": 14
+     "spiele": 6,
+     "siege": 6,
+     "saetze": "18:4",
+     "punkte": 17
     },
     {
      "platz": 2,
-     "team": "TuS Bonneberg III",
-     "kurz": "TuS Bonneberg III",
+     "team": "VG Lage II",
+     "kurz": "VG Lage II",
      "status": "rel-auf",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 4,
-     "saetze": "14:7",
-     "punkte": 11
+     "saetze": "16:7",
+     "punkte": 14
     },
     {
      "platz": 3,
-     "team": "VG Lage II",
-     "kurz": "VG Lage II",
+     "team": "TuS Bonneberg III",
+     "kurz": "TuS Bonneberg III",
      "status": "",
-     "spiele": 5,
-     "siege": 3,
-     "saetze": "13:7",
+     "spiele": 6,
+     "siege": 4,
+     "saetze": "15:10",
      "punkte": 11
     },
     {
@@ -4881,9 +5013,9 @@ window.SPIELDATEN = {
      "team": "TuRa Löhne II",
      "kurz": "TuRa Löhne II",
      "status": "",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 4,
-     "saetze": "13:8",
+     "saetze": "13:11",
      "punkte": 10
     },
     {
@@ -5728,32 +5860,68 @@ window.SPIELDATEN = {
      "nr": "21",
      "heim": "TuS Bonneberg III",
      "gast": "1. VC Minden III",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Vlotho",
-      "strasse": "Herforder Str. 8",
-      "plz": "32602",
-      "ort": "Vlotho",
-      "lat": 52.16529,
-      "lng": 8.85673
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       79,
+       92
+      ],
+      "details": [
+       [
+        17,
+        25
+       ],
+       [
+        15,
+        25
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        22,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "VG Lage II"
     },
     {
      "datum": "2026-11-29T11:30",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "22",
      "heim": "VG Lage II",
      "gast": "TuRa Löhne II",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Vlotho",
-      "strasse": "Herforder Str. 8",
-      "plz": "32602",
-      "ort": "Vlotho",
-      "lat": 52.16529,
-      "lng": 8.85673
+     "ergebnis": {
+      "saetze": [
+       3,
+       0
+      ],
+      "baelle": [
+       75,
+       50
+      ],
+      "details": [
+       [
+        25,
+        18
+       ],
+       [
+        25,
+        15
+       ],
+       [
+        25,
+        17
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TuS Bonneberg III"
     },
     {
@@ -6311,10 +6479,10 @@ window.SPIELDATEN = {
      "team": "OTSV Pr. Oldendorf",
      "kurz": "OTSV Pr. Oldendorf",
      "status": "auf",
-     "spiele": 6,
+     "spiele": 7,
      "siege": 5,
-     "saetze": "16:6",
-     "punkte": 14
+     "saetze": "18:9",
+     "punkte": 15
     },
     {
      "platz": 2,
@@ -6391,10 +6559,10 @@ window.SPIELDATEN = {
      "team": "TuS Brake III",
      "kurz": "TuS Brake III",
      "status": "ab",
-     "spiele": 6,
-     "siege": 0,
-     "saetze": "8:18",
-     "punkte": 2
+     "spiele": 7,
+     "siege": 1,
+     "saetze": "11:20",
+     "punkte": 4
     }
    ],
    "spiele": [
@@ -7453,15 +7621,39 @@ window.SPIELDATEN = {
      "nr": "31",
      "heim": "TuS Brake III",
      "gast": "OTSV Pr. Oldendorf",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       3,
+       2
+      ],
+      "baelle": [
+       107,
+       100
+      ],
+      "details": [
+       [
+        25,
+        20
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        20,
+        25
+       ],
+       [
+        22,
+        25
+       ],
+       [
+        15,
+        9
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "BTW Bünde"
     },
     {
