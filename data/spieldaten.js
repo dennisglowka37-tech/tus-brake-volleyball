@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-11-29T17:50",
+ "stand": "2026-11-29T21:24",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -2394,16 +2394,26 @@ window.SPIELDATEN = {
     },
     {
      "platz": 2,
+     "team": "TuS Bonneberg II",
+     "kurz": "TuS Bonneberg II",
+     "status": "rel-auf",
+     "spiele": 5,
+     "siege": 3,
+     "saetze": "12:8",
+     "punkte": 9
+    },
+    {
+     "platz": 3,
      "team": "TuRa Löhne",
      "kurz": "TuRa Löhne",
-     "status": "rel-auf",
+     "status": "",
      "spiele": 5,
      "siege": 3,
      "saetze": "11:10",
      "punkte": 9
     },
     {
-     "platz": 3,
+     "platz": 4,
      "team": "TuS Brake II",
      "kurz": "TuS Brake II",
      "status": "",
@@ -2413,7 +2423,7 @@ window.SPIELDATEN = {
      "punkte": 8
     },
     {
-     "platz": 4,
+     "platz": 5,
      "team": "TSVE Bielefeld II",
      "kurz": "TSVE Bielefeld II",
      "status": "",
@@ -2421,16 +2431,6 @@ window.SPIELDATEN = {
      "siege": 2,
      "saetze": "10:10",
      "punkte": 7
-    },
-    {
-     "platz": 5,
-     "team": "TuS Bonneberg II",
-     "kurz": "TuS Bonneberg II",
-     "status": "",
-     "spiele": 4,
-     "siege": 2,
-     "saetze": "9:8",
-     "punkte": 6
     },
     {
      "platz": 6,
@@ -2447,9 +2447,9 @@ window.SPIELDATEN = {
      "team": "BTW Bünde",
      "kurz": "BTW Bünde",
      "status": "rel-ab",
-     "spiele": 4,
+     "spiele": 5,
      "siege": 0,
-     "saetze": "5:12",
+     "saetze": "5:15",
      "punkte": 1
     }
    ],
@@ -3060,19 +3060,35 @@ window.SPIELDATEN = {
     },
     {
      "datum": "2026-11-29T16:30",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "18",
      "heim": "TuS Bonneberg II",
      "gast": "BTW Bünde",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       3,
+       0
+      ],
+      "baelle": [
+       75,
+       62
+      ],
+      "details": [
+       [
+        25,
+        18
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        25,
+        22
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TSVE Bielefeld II"
     },
     {
@@ -6476,32 +6492,32 @@ window.SPIELDATEN = {
    "tabelle": [
     {
      "platz": 1,
+     "team": "TuS Bonneberg",
+     "kurz": "TuS Bonneberg",
+     "status": "auf",
+     "spiele": 7,
+     "siege": 5,
+     "saetze": "19:9",
+     "punkte": 16
+    },
+    {
+     "platz": 2,
      "team": "OTSV Pr. Oldendorf",
      "kurz": "OTSV Pr. Oldendorf",
-     "status": "auf",
+     "status": "rel-auf",
      "spiele": 7,
      "siege": 5,
      "saetze": "18:9",
      "punkte": 15
     },
     {
-     "platz": 2,
+     "platz": 3,
      "team": "MTV Hausberge",
      "kurz": "MTV Hausberge",
-     "status": "rel-auf",
+     "status": "",
      "spiele": 7,
      "siege": 5,
      "saetze": "16:12",
-     "punkte": 13
-    },
-    {
-     "platz": 3,
-     "team": "TuS Bonneberg",
-     "kurz": "TuS Bonneberg",
-     "status": "",
-     "spiele": 6,
-     "siege": 4,
-     "saetze": "16:8",
      "punkte": 13
     },
     {
@@ -6509,9 +6525,9 @@ window.SPIELDATEN = {
      "team": "BTW Bünde",
      "kurz": "BTW Bünde",
      "status": "",
-     "spiele": 6,
+     "spiele": 7,
      "siege": 4,
-     "saetze": "14:9",
+     "saetze": "15:12",
      "punkte": 12
     },
     {
@@ -7658,19 +7674,39 @@ window.SPIELDATEN = {
     },
     {
      "datum": "2026-11-29T16:15",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "32",
      "heim": "BTW Bünde",
      "gast": "TuS Bonneberg",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       88,
+       90
+      ],
+      "details": [
+       [
+        20,
+        25
+       ],
+       [
+        23,
+        25
+       ],
+       [
+        25,
+        15
+       ],
+       [
+        20,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TuS Brake III"
     },
     {
