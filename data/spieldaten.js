@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-11-29T21:24",
+ "stand": "2026-11-30T20:01",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -4058,23 +4058,6 @@ window.SPIELDATEN = {
      "schiri": "TuS Brake III"
     },
     {
-     "datum": "2026-10-31T16:15",
-     "zeitOffen": true,
-     "nr": "14",
-     "heim": "TuS Brake III",
-     "gast": "Telekom Post SV Bielefeld VI",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Ubbedissen",
-      "strasse": "Pyrmonter Str. 9",
-      "plz": "33699",
-      "ort": "Bielefeld",
-      "lat": 51.9860104,
-      "lng": 8.6354429
-     },
-     "schiri": "SV Ubbedissen 09"
-    },
-    {
      "datum": "2026-11-03T19:00",
      "zeitOffen": false,
      "nr": "9",
@@ -4443,6 +4426,23 @@ window.SPIELDATEN = {
      },
      "halle": null,
      "schiri": "Telekom Post SV Bielefeld VI"
+    },
+    {
+     "datum": "2026-12-04T19:00",
+     "zeitOffen": true,
+     "nr": "14",
+     "heim": "TuS Brake III",
+     "gast": "Telekom Post SV Bielefeld VI",
+     "ergebnis": null,
+     "halle": {
+      "name": "Grundschule Brake",
+      "strasse": "Am Bohnenkamp 15",
+      "plz": "33729",
+      "ort": "Bielefeld",
+      "lat": 52.07442,
+      "lng": 8.60256
+     },
+     "schiri": "SV Ubbedissen 09"
     },
     {
      "datum": "2026-12-12T12:00",
@@ -10323,9 +10323,9 @@ window.SPIELDATEN = {
      "team": "VfB Schloß Holte IV",
      "kurz": "VfB Schloß Holte IV",
      "status": "rel-auf",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 4,
-     "saetze": "14:3",
+     "saetze": "15:6",
      "punkte": 13
     },
     {
@@ -10343,10 +10343,10 @@ window.SPIELDATEN = {
      "team": "SF Sennestadt III",
      "kurz": "SF Sennestadt III",
      "status": "",
-     "spiele": 4,
-     "siege": 2,
-     "saetze": "7:6",
-     "punkte": 6
+     "spiele": 5,
+     "siege": 3,
+     "saetze": "10:7",
+     "punkte": 9
     },
     {
      "platz": 6,
@@ -11066,15 +11066,35 @@ window.SPIELDATEN = {
      "nr": "23",
      "heim": "VfB Schloß Holte IV",
      "gast": "SF Sennestadt III",
-     "ergebnis": null,
-     "halle": {
-      "name": "Gymnasium Schloß Holte-Stukenbrock",
-      "strasse": "Holter Str. 155",
-      "plz": "33758",
-      "ort": "Schloß Holte-Stukenbrock",
-      "lat": 51.90124,
-      "lng": 8.63477
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       90,
+       94
+      ],
+      "details": [
+       [
+        26,
+        28
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        17,
+        25
+       ],
+       [
+        22,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "TPSV Bielefeld V"
     },
     {
@@ -11290,6 +11310,16 @@ window.SPIELDATEN = {
       "lng": 8.5867344
      },
      "schiri": "SF Sennestadt III"
+    },
+    {
+     "datum": "2026-12-20T16:00",
+     "zeitOffen": true,
+     "nr": "12",
+     "heim": "Wiedenbrücker TV",
+     "gast": "SF Sennestadt III",
+     "ergebnis": null,
+     "halle": null,
+     "schiri": ""
     },
     {
      "datum": "2027-01-16T14:00",
