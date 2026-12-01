@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-11-30T20:01",
+ "stand": "2026-12-01T09:59",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -12060,15 +12060,31 @@ window.SPIELDATEN = {
      "nr": "13",
      "heim": "TuS Brake",
      "gast": "TPSV Bielefeld III",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       0,
+       3
+      ],
+      "baelle": [
+       64,
+       76
+      ],
+      "details": [
+       [
+        24,
+        26
+       ],
+       [
+        21,
+        25
+       ],
+       [
+        19,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "",
      "runde": "Halb-Finale"
     }
