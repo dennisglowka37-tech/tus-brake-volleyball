@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-12-01T09:59",
+ "stand": "2026-12-02T10:33",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -6542,32 +6542,32 @@ window.SPIELDATEN = {
     },
     {
      "platz": 6,
+     "team": "SuS Holzhausen II",
+     "kurz": "SuS Holzhausen II",
+     "status": "",
+     "spiele": 7,
+     "siege": 3,
+     "saetze": "13:14",
+     "punkte": 10
+    },
+    {
+     "platz": 7,
      "team": "Telekom Post SV Bielefeld III",
      "kurz": "TPSV Bielefeld III",
-     "status": "",
+     "status": "rel-ab",
      "spiele": 7,
      "siege": 3,
      "saetze": "9:15",
      "punkte": 9
     },
     {
-     "platz": 7,
-     "team": "SuS Holzhausen II",
-     "kurz": "SuS Holzhausen II",
-     "status": "rel-ab",
-     "spiele": 6,
-     "siege": 2,
-     "saetze": "10:14",
-     "punkte": 7
-    },
-    {
      "platz": 8,
      "team": "SSV Pr. Ströhen",
      "kurz": "SSV Pr. Ströhen",
      "status": "ab",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 2,
-     "saetze": "8:17",
+     "saetze": "8:20",
      "punkte": 6
     },
     {
@@ -7715,15 +7715,31 @@ window.SPIELDATEN = {
      "nr": "15",
      "heim": "SuS Holzhausen II",
      "gast": "SSV Pr. Ströhen",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Holzhausen",
-      "strasse": "Bahnhofstr. 16",
-      "plz": "32361",
-      "ort": "Preußisch Oldendorf",
-      "lat": 52.28858,
-      "lng": 8.53638
+     "ergebnis": {
+      "saetze": [
+       3,
+       0
+      ],
+      "baelle": [
+       75,
+       53
+      ],
+      "details": [
+       [
+        25,
+        7
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        25,
+        23
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
