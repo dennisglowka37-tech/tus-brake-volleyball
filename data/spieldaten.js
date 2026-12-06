@@ -1,7 +1,7 @@
 // Automatisch erzeugt von scripts/daten_aktualisieren.py – nicht von Hand bearbeiten.
 window.SPIELDATEN = {
  "saison": "2026/27",
- "stand": "2026-12-02T10:33",
+ "stand": "2026-12-06T09:31",
  "quelle": "https://ergebnisdienst.volleyball.nrw",
  "ligen": [
   {
@@ -33,23 +33,33 @@ window.SPIELDATEN = {
      "team": "Soester TV",
      "kurz": "Soester TV",
      "status": "",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 6,
-     "saetze": "18:8",
-     "punkte": 16
+     "saetze": "20:11",
+     "punkte": 17
     },
     {
      "platz": 4,
      "team": "Spvg. Steinhagen",
      "kurz": "Spvg. Steinhagen",
      "status": "",
-     "spiele": 7,
-     "siege": 5,
-     "saetze": "16:11",
-     "punkte": 13
+     "spiele": 8,
+     "siege": 6,
+     "saetze": "19:13",
+     "punkte": 15
     },
     {
      "platz": 5,
+     "team": "TV Brilon",
+     "kurz": "TV Brilon",
+     "status": "",
+     "spiele": 8,
+     "siege": 4,
+     "saetze": "19:17",
+     "punkte": 14
+    },
+    {
+     "platz": 6,
      "team": "Telekom Post SV Bielefeld III",
      "kurz": "Telekom Post SV Bielefeld III",
      "status": "",
@@ -59,7 +69,7 @@ window.SPIELDATEN = {
      "punkte": 13
     },
     {
-     "platz": 6,
+     "platz": 7,
      "team": "TV Pivitsheide",
      "kurz": "Pivitsheide",
      "status": "",
@@ -67,16 +77,6 @@ window.SPIELDATEN = {
      "siege": 4,
      "saetze": "17:17",
      "punkte": 12
-    },
-    {
-     "platz": 7,
-     "team": "TV Brilon",
-     "kurz": "TV Brilon",
-     "status": "",
-     "spiele": 7,
-     "siege": 3,
-     "saetze": "16:16",
-     "punkte": 11
     },
     {
      "platz": 8,
@@ -103,9 +103,9 @@ window.SPIELDATEN = {
      "team": "SG Levern-Rahden",
      "kurz": "SG Levern-Rahden",
      "status": "ab",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 0,
-     "saetze": "2:21",
+     "saetze": "3:24",
      "punkte": 1
     }
    ],
@@ -1498,15 +1498,35 @@ window.SPIELDATEN = {
      "nr": "20",
      "heim": "SG Levern-Rahden",
      "gast": "TV Brilon",
-     "ergebnis": null,
-     "halle": {
-      "name": "Sport- und Festhalle Levern",
-      "strasse": "Schröttinghauser Str. 25",
-      "plz": "32351",
-      "ort": "Stemwede",
-      "lat": 52.3721968,
-      "lng": 8.4461435
+     "ergebnis": {
+      "saetze": [
+       1,
+       3
+      ],
+      "baelle": [
+       81,
+       95
+      ],
+      "details": [
+       [
+        25,
+        20
+       ],
+       [
+        16,
+        25
+       ],
+       [
+        21,
+        25
+       ],
+       [
+        19,
+        25
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
@@ -1515,15 +1535,39 @@ window.SPIELDATEN = {
      "nr": "17",
      "heim": "Spvg. Steinhagen",
      "gast": "Soester TV",
-     "ergebnis": null,
-     "halle": {
-      "name": "Hörmann Sportzentrum",
-      "strasse": "Am Cronsbach 12",
-      "plz": "33803",
-      "ort": "Steinhagen",
-      "lat": 52.0022996,
-      "lng": 8.4274412
+     "ergebnis": {
+      "saetze": [
+       3,
+       2
+      ],
+      "baelle": [
+       107,
+       102
+      ],
+      "details": [
+       [
+        18,
+        25
+       ],
+       [
+        24,
+        26
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        15,
+        9
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
@@ -2394,16 +2438,26 @@ window.SPIELDATEN = {
     },
     {
      "platz": 2,
+     "team": "TuS Brake II",
+     "kurz": "TuS Brake II",
+     "status": "rel-auf",
+     "spiele": 5,
+     "siege": 4,
+     "saetze": "12:7",
+     "punkte": 11
+    },
+    {
+     "platz": 3,
      "team": "TuS Bonneberg II",
      "kurz": "TuS Bonneberg II",
-     "status": "rel-auf",
+     "status": "",
      "spiele": 5,
      "siege": 3,
      "saetze": "12:8",
      "punkte": 9
     },
     {
-     "platz": 3,
+     "platz": 4,
      "team": "TuRa Löhne",
      "kurz": "TuRa Löhne",
      "status": "",
@@ -2411,16 +2465,6 @@ window.SPIELDATEN = {
      "siege": 3,
      "saetze": "11:10",
      "punkte": 9
-    },
-    {
-     "platz": 4,
-     "team": "TuS Brake II",
-     "kurz": "TuS Brake II",
-     "status": "",
-     "spiele": 4,
-     "siege": 3,
-     "saetze": "9:7",
-     "punkte": 8
     },
     {
      "platz": 5,
@@ -2447,9 +2491,9 @@ window.SPIELDATEN = {
      "team": "BTW Bünde",
      "kurz": "BTW Bünde",
      "status": "rel-ab",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 0,
-     "saetze": "5:15",
+     "saetze": "5:18",
      "punkte": 1
     }
    ],
@@ -3097,15 +3141,31 @@ window.SPIELDATEN = {
      "nr": "7",
      "heim": "TuS Brake II",
      "gast": "BTW Bünde",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       3,
+       0
+      ],
+      "baelle": [
+       82,
+       67
+      ],
+      "details": [
+       [
+        25,
+        16
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        25,
+        21
+       ]
+      ]
      },
+     "halle": null,
      "schiri": ""
     },
     {
@@ -3554,6 +3614,16 @@ window.SPIELDATEN = {
     },
     {
      "platz": 4,
+     "team": "TuS Brake III",
+     "kurz": "TuS Brake III",
+     "status": "",
+     "spiele": 6,
+     "siege": 3,
+     "saetze": "11:13",
+     "punkte": 8
+    },
+    {
+     "platz": 5,
      "team": "SV Ubbedissen",
      "kurz": "SV Ubbedissen 09",
      "status": "",
@@ -3561,16 +3631,6 @@ window.SPIELDATEN = {
      "siege": 2,
      "saetze": "8:13",
      "punkte": 6
-    },
-    {
-     "platz": 5,
-     "team": "TuS Brake III",
-     "kurz": "TuS Brake III",
-     "status": "",
-     "spiele": 5,
-     "siege": 2,
-     "saetze": "8:12",
-     "punkte": 5
     },
     {
      "platz": 6,
@@ -3597,9 +3657,9 @@ window.SPIELDATEN = {
      "team": "Telekom Post SV Bielefeld VI",
      "kurz": "Telekom Post SV Bielefeld VI",
      "status": "",
-     "spiele": 5,
+     "spiele": 6,
      "siege": 1,
-     "saetze": "6:14",
+     "saetze": "7:17",
      "punkte": 3
     }
    ],
@@ -4429,19 +4489,39 @@ window.SPIELDATEN = {
     },
     {
      "datum": "2026-12-04T19:00",
-     "zeitOffen": true,
+     "zeitOffen": false,
      "nr": "14",
      "heim": "TuS Brake III",
      "gast": "Telekom Post SV Bielefeld VI",
-     "ergebnis": null,
-     "halle": {
-      "name": "Grundschule Brake",
-      "strasse": "Am Bohnenkamp 15",
-      "plz": "33729",
-      "ort": "Bielefeld",
-      "lat": 52.07442,
-      "lng": 8.60256
+     "ergebnis": {
+      "saetze": [
+       3,
+       1
+      ],
+      "baelle": [
+       99,
+       82
+      ],
+      "details": [
+       [
+        25,
+        18
+       ],
+       [
+        24,
+        26
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        25,
+        18
+       ]
+      ]
      },
+     "halle": null,
      "schiri": "SV Ubbedissen 09"
     },
     {
